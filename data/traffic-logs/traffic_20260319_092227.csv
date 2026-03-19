@@ -1,0 +1,201 @@
+timestamp,type,bot_name,user_agent,ip,page_url,referrer,status_code,duration_ms
+2026-03-19T09:22:27.096495+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/blog/artikel-2/,https://www.bing.com/,0,0.0
+2026-03-19T09:22:28.949323+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/produkte/,https://www.bing.com/,0,0.0
+2026-03-19T09:22:29.383748+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/artikel-2/,,0,0.0
+2026-03-19T09:22:30.527272+00:00,Klassischer Bot,Facebook Crawler,facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php),n/a,http://typo3/leistungen/,,0,0.0
+2026-03-19T09:22:31.481079+00:00,KI-Bot,Claude-User,Claude-User/1.0 (+https://anthropic.com/claude-user),n/a,http://typo3/,,0,0.0
+2026-03-19T09:22:34.863243+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/artikel-1/,https://www.bing.com/,204,1880.0
+2026-03-19T09:22:35.898416+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/,https://www.bing.com/,204,150.5
+2026-03-19T09:22:36.436541+00:00,KI-Bot,MetaAI-Crawler,meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler),n/a,http://typo3/datenschutz/,,204,53.3
+2026-03-19T09:22:37.650296+00:00,KI-Bot,MetaAI-Crawler,meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler),n/a,http://typo3/leistungen/,,204,42.0
+2026-03-19T09:22:39.082607+00:00,KI-Bot,CopilotScraping,Mozilla/5.0 AppleWebKit/537.36; compatible; CopilotScraping/1.0 (+https://aka.ms/CopilotScraping),n/a,http://typo3/blog/,,204,509.4
+2026-03-19T09:22:40.689251+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/artikel-2/,https://www.google.com/,204,83.3
+2026-03-19T09:22:42.258661+00:00,Klassischer Bot,Googlebot,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),n/a,http://typo3/ueber-uns/,,204,49.8
+2026-03-19T09:22:43.509549+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/,,204,46.5
+2026-03-19T09:22:44.987380+00:00,KI-Bot,CopilotScraping,Mozilla/5.0 AppleWebKit/537.36; compatible; CopilotScraping/1.0 (+https://aka.ms/CopilotScraping),n/a,http://typo3/produkte/,,204,202.9
+2026-03-19T09:22:45.391077+00:00,KI-Bot,ClaudeBot,Mozilla/5.0 (compatible; ClaudeBot/1.0; +https://anthropic.com/claudebot),n/a,http://typo3/produkte/,,204,28.4
+2026-03-19T09:22:47.277866+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/leistungen/,,204,56.2
+2026-03-19T09:22:47.757241+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/produkte/kategorie-a/,https://www.linkedin.com/,204,54.8
+2026-03-19T09:22:48.341369+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/,https://www.bing.com/,204,38.8
+2026-03-19T09:22:50.053031+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/impressum/,https://www.linkedin.com/,204,40.9
+2026-03-19T09:22:50.690287+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/impressum/,https://www.google.com/,204,40.4
+2026-03-19T09:22:52.081820+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/impressum/,https://www.google.com/,204,65.9
+2026-03-19T09:22:53.058853+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/produkte/kategorie-a/,,204,39.7
+2026-03-19T09:22:53.649742+00:00,Klassischer Bot,Bingbot,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),n/a,http://typo3/produkte/kategorie-a/,,204,35.0
+2026-03-19T09:22:55.005710+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/ueber-uns/,https://www.linkedin.com/,204,37.3
+2026-03-19T09:22:55.915612+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/,,204,47.2
+2026-03-19T09:22:57.489667+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/leistungen/,,204,49.9
+2026-03-19T09:22:59.375264+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/,https://www.google.de/,204,41.4
+2026-03-19T09:23:00.940547+00:00,Klassischer Bot,Twitterbot,Twitterbot/1.0,n/a,http://typo3/produkte/kategorie-a/,,204,34.5
+2026-03-19T09:23:02.037482+00:00,KI-Bot,Gemini-User,Mozilla/5.0 (compatible; Gemini-User/1.0; +https://cloud.google.com/vertex-ai),n/a,http://typo3/impressum/,,204,22.7
+2026-03-19T09:23:03.377193+00:00,KI-Bot,ClaudeBot,Mozilla/5.0 (compatible; ClaudeBot/1.0; +https://anthropic.com/claudebot),n/a,http://typo3/kontakt/,,204,31.2
+2026-03-19T09:23:04.607810+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/produkte/kategorie-a/,https://www.google.com/,204,41.9
+2026-03-19T09:23:06.619393+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/,,204,48.4
+2026-03-19T09:23:08.491882+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/impressum/,,204,133.3
+2026-03-19T09:23:08.941092+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/produkte/,https://duckduckgo.com/,204,56.5
+2026-03-19T09:23:10.304861+00:00,Klassischer Bot,DuckDuckBot,DuckDuckBot/1.0; (+http://duckduckgo.com/duckduckbot.html),n/a,http://typo3/produkte/kategorie-a/,,204,63.0
+2026-03-19T09:23:11.105739+00:00,Klassischer Bot,Bingbot,Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm),n/a,http://typo3/impressum/,,204,53.3
+2026-03-19T09:23:11.659681+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/,https://www.bing.com/,204,43.0
+2026-03-19T09:23:12.328986+00:00,KI-Bot,MetaAI-Crawler,meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler),n/a,http://typo3/blog/artikel-1/,,204,35.6
+2026-03-19T09:23:13.867877+00:00,KI-Bot,Gemini-User,Mozilla/5.0 (compatible; Gemini-User/1.0; +https://cloud.google.com/vertex-ai),n/a,http://typo3/blog/artikel-1/,,204,39.8
+2026-03-19T09:23:15.835659+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/kontakt/,,204,102.7
+2026-03-19T09:23:17.082840+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/kontakt/,https://www.google.com/,204,81.0
+2026-03-19T09:23:18.718275+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/kontakt/,https://duckduckgo.com/,204,72.6
+2026-03-19T09:23:19.507579+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/artikel-2/,https://www.google.de/,204,33.5
+2026-03-19T09:23:21.022269+00:00,Mensch,—,Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:123.0) Gecko/20100101 Firefox/123.0,n/a,http://typo3/blog/,https://t.co/,204,59.8
+2026-03-19T09:23:23.019744+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/,https://www.linkedin.com/,204,70.0
+2026-03-19T09:23:23.420654+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/artikel-2/,https://duckduckgo.com/,204,38.9
+2026-03-19T09:23:24.018182+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/produkte/kategorie-a/,https://www.google.com/,204,44.6
+2026-03-19T09:23:25.986274+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/impressum/,https://www.google.com/,204,42.4
+2026-03-19T09:23:26.395616+00:00,Klassischer Bot,AhrefsBot,Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/),n/a,http://typo3/,,204,38.1
+2026-03-19T09:23:27.118685+00:00,Mensch,—,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E1",n/a,http://typo3/impressum/,https://www.bing.com/,204,68.0
+2026-03-19T09:23:27.896223+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/ueber-uns/,https://www.bing.com/,204,49.7
+2026-03-19T09:23:29.797444+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/kontakt/,,204,44.0
+2026-03-19T09:23:31.541966+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/datenschutz/,https://duckduckgo.com/,204,40.6
+2026-03-19T09:23:32.976259+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/datenschutz/,https://duckduckgo.com/,204,40.3
+2026-03-19T09:23:34.156256+00:00,KI-Bot,PerplexityBot,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",n/a,http://typo3/leistungen/,,204,25.3
+2026-03-19T09:23:35.066676+00:00,Mensch,—,"Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.6261.90 Mobile Safari/537.3",n/a,http://typo3/kontakt/,https://www.linkedin.com/,204,59.9
+2026-03-19T09:23:36.779806+00:00,Klassischer Bot,Twitterbot,Twitterbot/1.0,n/a,http://typo3/blog/,,204,35.4
+2026-03-19T09:23:37.426318+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.",n/a,http://typo3/blog/artikel-1/,https://t.co/,204,34.8
+2026-03-19T09:23:38.461618+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/ueber-uns/,,204,40.5
+2026-03-19T09:23:39.821635+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/,https://www.google.com/,204,36.2
+2026-03-19T09:23:41.513166+00:00,KI-Bot,Claude-User,Claude-User/1.0 (+https://anthropic.com/claude-user),n/a,http://typo3/produkte/kategorie-a/,,204,31.9
+2026-03-19T09:23:42.481636+00:00,Klassischer Bot,YandexBot,Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots),n/a,http://typo3/blog/artikel-1/,,204,33.0
+2026-03-19T09:23:42.953168+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/produkte/,,204,34.0
+2026-03-19T09:23:44.322809+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/kontakt/,,204,37.2
+2026-03-19T09:23:46.327944+00:00,Mensch,—,"Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.6261.90 Mobile Safari/537.3",n/a,http://typo3/blog/artikel-2/,https://www.google.com/,204,72.8
+2026-03-19T09:23:48.190027+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/leistungen/,https://duckduckgo.com/,204,41.5
+2026-03-19T09:23:49.701258+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/,https://www.bing.com/,204,38.1
+2026-03-19T09:23:51.240411+00:00,Klassischer Bot,Facebook Crawler,facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php),n/a,http://typo3/leistungen/,,204,32.3
+2026-03-19T09:23:52.379173+00:00,Klassischer Bot,Twitterbot,Twitterbot/1.0,n/a,http://typo3/blog/artikel-1/,,204,31.0
+2026-03-19T09:23:52.983561+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/ueber-uns/,https://www.linkedin.com/,204,35.2
+2026-03-19T09:23:53.806916+00:00,Klassischer Bot,YandexBot,Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots),n/a,http://typo3/produkte/kategorie-a/,,204,33.3
+2026-03-19T09:23:55.671912+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/impressum/,https://t.co/,204,37.7
+2026-03-19T09:23:56.900275+00:00,KI-Bot,ChatGPT-User,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot",n/a,http://typo3/datenschutz/,,204,27.2
+2026-03-19T09:23:57.623168+00:00,Klassischer Bot,Twitterbot,Twitterbot/1.0,n/a,http://typo3/,,204,30.7
+2026-03-19T09:23:58.422636+00:00,Mensch,—,"Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.6261.90 Mobile Safari/537.3",n/a,http://typo3/blog/artikel-2/,https://t.co/,204,55.2
+2026-03-19T09:23:59.417808+00:00,Mensch,—,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E1",n/a,http://typo3/blog/artikel-2/,,204,56.7
+2026-03-19T09:24:00.657208+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/impressum/,https://www.linkedin.com/,204,39.5
+2026-03-19T09:24:02.319630+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/,,204,40.4
+2026-03-19T09:24:04.329138+00:00,Mensch,—,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E1",n/a,http://typo3/blog/artikel-1/,https://www.google.com/,204,67.5
+2026-03-19T09:24:05.466804+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/blog/artikel-1/,,204,133.6
+2026-03-19T09:24:05.879134+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/leistungen/,https://www.google.de/,204,72.9
+2026-03-19T09:24:06.496635+00:00,KI-Bot,MetaAI-Crawler,meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler),n/a,http://typo3/blog/,,204,42.4
+2026-03-19T09:24:07.949175+00:00,KI-Bot,Gemini-User,Mozilla/5.0 (compatible; Gemini-User/1.0; +https://cloud.google.com/vertex-ai),n/a,http://typo3/blog/,,204,24.2
+2026-03-19T09:24:08.918945+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/kontakt/,https://www.linkedin.com/,204,51.1
+2026-03-19T09:24:10.933917+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/blog/artikel-1/,https://www.google.de/,204,119.0
+2026-03-19T09:24:12.721733+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/,https://t.co/,204,44.3
+2026-03-19T09:24:14.743912+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/blog/,https://www.google.com/,204,34.3
+2026-03-19T09:24:15.617888+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/datenschutz/,https://www.bing.com/,204,37.5
+2026-03-19T09:24:16.776651+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/kontakt/,https://www.bing.com/,204,110.2
+2026-03-19T09:24:18.189335+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/ueber-uns/,https://www.linkedin.com/,204,42.0
+2026-03-19T09:24:19.764758+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/produkte/,https://t.co/,204,122.8
+2026-03-19T09:24:20.690044+00:00,KI-Bot,Claude-User,Claude-User/1.0 (+https://anthropic.com/claude-user),n/a,http://typo3/produkte/,,204,36.9
+2026-03-19T09:24:22.695446+00:00,KI-Bot,CopilotScraping,Mozilla/5.0 AppleWebKit/537.36; compatible; CopilotScraping/1.0 (+https://aka.ms/CopilotScraping),n/a,http://typo3/blog/artikel-2/,,204,64.8
+2026-03-19T09:24:24.216386+00:00,KI-Bot,PerplexityBot,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",n/a,http://typo3/blog/,,204,26.0
+2026-03-19T09:24:25.539969+00:00,Klassischer Bot,DuckDuckBot,DuckDuckBot/1.0; (+http://duckduckgo.com/duckduckbot.html),n/a,http://typo3/leistungen/,,204,41.6
+2026-03-19T09:24:26.682203+00:00,KI-Bot,Claude-User,Claude-User/1.0 (+https://anthropic.com/claude-user),n/a,http://typo3/kontakt/,,204,26.0
+2026-03-19T09:24:28.541837+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/ueber-uns/,https://www.google.com/,204,42.8
+2026-03-19T09:24:29.132284+00:00,KI-Bot,MetaAI-Crawler,meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler),n/a,http://typo3/produkte/kategorie-a/,,204,24.0
+2026-03-19T09:24:30.863282+00:00,Klassischer Bot,YandexBot,Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots),n/a,http://typo3/blog/,,204,36.7
+2026-03-19T09:24:32.482143+00:00,Klassischer Bot,Facebook Crawler,facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php),n/a,http://typo3/blog/,,204,38.0
+2026-03-19T09:24:33.694671+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/produkte/kategorie-a/,,204,34.8
+2026-03-19T09:24:34.067268+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/ueber-uns/,https://www.bing.com/,204,34.3
+2026-03-19T09:24:34.556354+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/,https://t.co/,204,138.9
+2026-03-19T09:24:35.816738+00:00,Klassischer Bot,Facebook Crawler,facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php),n/a,http://typo3/blog/,,204,33.6
+2026-03-19T09:24:37.755677+00:00,KI-Bot,Applebot-Extended,Applebot-Extended/1.0 (+http://www.apple.com/go/applebot),n/a,http://typo3/ueber-uns/,,204,30.8
+2026-03-19T09:24:38.299787+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/ueber-uns/,,204,44.2
+2026-03-19T09:24:39.902436+00:00,Mensch,—,Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:123.0) Gecko/20100101 Firefox/123.0,n/a,http://typo3/impressum/,https://www.google.com/,204,49.7
+2026-03-19T09:24:40.817067+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/datenschutz/,https://www.linkedin.com/,204,99.9
+2026-03-19T09:24:41.538909+00:00,Klassischer Bot,Googlebot,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),n/a,http://typo3/,,204,40.2
+2026-03-19T09:24:41.949344+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/blog/artikel-2/,,204,68.2
+2026-03-19T09:24:43.142492+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/datenschutz/,,204,65.1
+2026-03-19T09:24:44.013888+00:00,Klassischer Bot,Googlebot,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),n/a,http://typo3/kontakt/,,204,39.4
+2026-03-19T09:24:45.025401+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/blog/,https://t.co/,204,56.9
+2026-03-19T09:24:46.250235+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/blog/,https://www.linkedin.com/,204,34.3
+2026-03-19T09:24:48.229147+00:00,Mensch,—,"Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.6261.90 Mobile Safari/537.3",n/a,http://typo3/,https://t.co/,204,106.6
+2026-03-19T09:24:48.865403+00:00,KI-Bot,CopilotScraping,Mozilla/5.0 AppleWebKit/537.36; compatible; CopilotScraping/1.0 (+https://aka.ms/CopilotScraping),n/a,http://typo3/ueber-uns/,,204,115.7
+2026-03-19T09:24:50.728207+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/leistungen/,https://www.bing.com/,204,34.3
+2026-03-19T09:24:52.588759+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/impressum/,https://www.google.de/,204,36.2
+2026-03-19T09:24:54.182832+00:00,KI-Bot,ClaudeBot,Mozilla/5.0 (compatible; ClaudeBot/1.0; +https://anthropic.com/claudebot),n/a,http://typo3/blog/,,204,22.4
+2026-03-19T09:24:54.879836+00:00,Klassischer Bot,DuckDuckBot,DuckDuckBot/1.0; (+http://duckduckgo.com/duckduckbot.html),n/a,http://typo3/produkte/,,204,35.6
+2026-03-19T09:24:55.734327+00:00,Klassischer Bot,AhrefsBot,Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/),n/a,http://typo3/leistungen/,,204,37.9
+2026-03-19T09:24:57.336130+00:00,KI-Bot,Claude-User,Claude-User/1.0 (+https://anthropic.com/claude-user),n/a,http://typo3/kontakt/,,204,28.2
+2026-03-19T09:24:58.678837+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/blog/artikel-2/,https://www.google.de/,204,41.6
+2026-03-19T09:25:00.373463+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/blog/artikel-2/,,204,117.1
+2026-03-19T09:25:01.666666+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/blog/,https://www.bing.com/,204,38.3
+2026-03-19T09:25:02.504235+00:00,Mensch,—,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E1",n/a,http://typo3/datenschutz/,https://www.bing.com/,204,51.0
+2026-03-19T09:25:03.614453+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/ueber-uns/,,204,50.6
+2026-03-19T09:25:04.204174+00:00,KI-Bot,Applebot-Extended,Applebot-Extended/1.0 (+http://www.apple.com/go/applebot),n/a,http://typo3/blog/artikel-2/,,204,26.3
+2026-03-19T09:25:05.099501+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/datenschutz/,,204,109.8
+2026-03-19T09:25:05.582454+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/datenschutz/,,204,54.5
+2026-03-19T09:25:06.247353+00:00,Klassischer Bot,YandexBot,Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots),n/a,http://typo3/datenschutz/,,204,39.9
+2026-03-19T09:25:06.953458+00:00,Mensch,—,Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:123.0) Gecko/20100101 Firefox/123.0,n/a,http://typo3/produkte/,,204,38.0
+2026-03-19T09:25:07.951431+00:00,Klassischer Bot,Facebook Crawler,facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php),n/a,http://typo3/impressum/,,204,34.5
+2026-03-19T09:25:08.470191+00:00,KI-Bot,Applebot-Extended,Applebot-Extended/1.0 (+http://www.apple.com/go/applebot),n/a,http://typo3/datenschutz/,,204,22.6
+2026-03-19T09:25:09.956726+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/produkte/,https://t.co/,204,49.2
+2026-03-19T09:25:11.690628+00:00,KI-Bot,ClaudeBot,Mozilla/5.0 (compatible; ClaudeBot/1.0; +https://anthropic.com/claudebot),n/a,http://typo3/leistungen/,,204,34.7
+2026-03-19T09:25:13.207897+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/blog/artikel-2/,https://www.google.de/,204,52.9
+2026-03-19T09:25:14.808527+00:00,KI-Bot,CopilotScraping,Mozilla/5.0 AppleWebKit/537.36; compatible; CopilotScraping/1.0 (+https://aka.ms/CopilotScraping),n/a,http://typo3/produkte/,,204,121.1
+2026-03-19T09:25:15.582468+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/impressum/,https://www.bing.com/,204,43.4
+2026-03-19T09:25:17.500483+00:00,KI-Bot,Claude-User,Claude-User/1.0 (+https://anthropic.com/claude-user),n/a,http://typo3/impressum/,,204,33.9
+2026-03-19T09:25:18.070327+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/blog/,https://www.linkedin.com/,204,48.8
+2026-03-19T09:25:19.655516+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/leistungen/,https://www.google.com/,204,39.3
+2026-03-19T09:25:21.201732+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/ueber-uns/,,204,44.8
+2026-03-19T09:25:22.243008+00:00,Mensch,—,Mozilla/5.0 (X11; Linux x86_64; rv:122.0) Gecko/20100101 Firefox/122.0,n/a,http://typo3/impressum/,https://www.google.com/,204,40.9
+2026-03-19T09:25:22.642941+00:00,Klassischer Bot,YandexBot,Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots),n/a,http://typo3/blog/artikel-2/,,204,41.9
+2026-03-19T09:25:24.081563+00:00,Mensch,—,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E1",n/a,http://typo3/blog/artikel-2/,,204,57.9
+2026-03-19T09:25:25.827899+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/,https://duckduckgo.com/,204,48.9
+2026-03-19T09:25:26.700032+00:00,KI-Bot,CopilotScraping,Mozilla/5.0 AppleWebKit/537.36; compatible; CopilotScraping/1.0 (+https://aka.ms/CopilotScraping),n/a,http://typo3/impressum/,,204,49.3
+2026-03-19T09:25:28.759895+00:00,KI-Bot,CopilotScraping,Mozilla/5.0 AppleWebKit/537.36; compatible; CopilotScraping/1.0 (+https://aka.ms/CopilotScraping),n/a,http://typo3/blog/artikel-1/,,204,64.5
+2026-03-19T09:25:30.641237+00:00,KI-Bot,ChatGPT-User,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot",n/a,http://typo3/ueber-uns/,,204,30.1
+2026-03-19T09:25:32.268216+00:00,KI-Bot,MetaAI-Crawler,meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler),n/a,http://typo3/blog/artikel-1/,,204,38.1
+2026-03-19T09:25:34.151614+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.",n/a,http://typo3/,https://www.google.de/,204,53.2
+2026-03-19T09:25:35.903748+00:00,Mensch,—,"Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.6261.90 Mobile Safari/537.3",n/a,http://typo3/kontakt/,,204,83.4
+2026-03-19T09:25:37.152474+00:00,Klassischer Bot,AhrefsBot,Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/),n/a,http://typo3/produkte/,,204,35.7
+2026-03-19T09:25:38.416520+00:00,KI-Bot,Gemini-User,Mozilla/5.0 (compatible; Gemini-User/1.0; +https://cloud.google.com/vertex-ai),n/a,http://typo3/kontakt/,,204,34.0
+2026-03-19T09:25:40.274208+00:00,Klassischer Bot,YandexBot,Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots),n/a,http://typo3/datenschutz/,,204,39.4
+2026-03-19T09:25:41.674095+00:00,KI-Bot,Gemini-User,Mozilla/5.0 (compatible; Gemini-User/1.0; +https://cloud.google.com/vertex-ai),n/a,http://typo3/ueber-uns/,,204,31.4
+2026-03-19T09:25:42.056896+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/,https://www.bing.com/,204,58.5
+2026-03-19T09:25:43.714613+00:00,Mensch,—,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E1",n/a,http://typo3/produkte/,https://www.google.de/,204,65.1
+2026-03-19T09:25:45.406946+00:00,KI-Bot,MetaAI-Crawler,meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler),n/a,http://typo3/blog/artikel-1/,,204,31.9
+2026-03-19T09:25:47.166456+00:00,Klassischer Bot,Googlebot,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),n/a,http://typo3/kontakt/,,204,35.9
+2026-03-19T09:25:48.714525+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/produkte/,https://t.co/,204,42.0
+2026-03-19T09:25:50.512615+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/,https://duckduckgo.com/,204,39.9
+2026-03-19T09:25:51.938764+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.",n/a,http://typo3/produkte/kategorie-a/,https://duckduckgo.com/,204,41.5
+2026-03-19T09:25:52.423406+00:00,KI-Bot,ChatGPT-User,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot",n/a,http://typo3/blog/artikel-2/,,204,34.6
+2026-03-19T09:25:52.835925+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/produkte/kategorie-a/,https://www.bing.com/,204,42.1
+2026-03-19T09:25:54.086426+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/produkte/,,204,68.4
+2026-03-19T09:25:55.952713+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36 Edg/122.",n/a,http://typo3/produkte/,,204,42.7
+2026-03-19T09:25:56.832754+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/kontakt/,,204,46.0
+2026-03-19T09:25:57.213424+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/produkte/,https://www.google.com/,204,53.8
+2026-03-19T09:25:59.145776+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/blog/artikel-1/,https://www.google.de/,204,78.7
+2026-03-19T09:26:00.077621+00:00,KI-Bot,Claude-User,Claude-User/1.0 (+https://anthropic.com/claude-user),n/a,http://typo3/blog/,,204,33.8
+2026-03-19T09:26:02.036276+00:00,Klassischer Bot,Googlebot,Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html),n/a,http://typo3/leistungen/,,204,36.6
+2026-03-19T09:26:03.527350+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/datenschutz/,https://t.co/,204,83.7
+2026-03-19T09:26:04.590308+00:00,KI-Bot,PerplexityBot,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",n/a,http://typo3/blog/artikel-1/,,204,31.8
+2026-03-19T09:26:05.241021+00:00,Klassischer Bot,Facebook Crawler,facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php),n/a,http://typo3/produkte/,,204,40.7
+2026-03-19T09:26:06.855294+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/impressum/,https://www.google.de/,204,54.8
+2026-03-19T09:26:07.238105+00:00,KI-Bot,Claude-User,Claude-User/1.0 (+https://anthropic.com/claude-user),n/a,http://typo3/ueber-uns/,,204,35.9
+2026-03-19T09:26:08.878299+00:00,Mensch,—,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E1",n/a,http://typo3/blog/,https://duckduckgo.com/,204,57.0
+2026-03-19T09:26:09.542668+00:00,KI-Bot,MetaAI-Crawler,meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler),n/a,http://typo3/kontakt/,,204,27.2
+2026-03-19T09:26:11.090260+00:00,KI-Bot,CopilotScraping,Mozilla/5.0 AppleWebKit/537.36; compatible; CopilotScraping/1.0 (+https://aka.ms/CopilotScraping),n/a,http://typo3/blog/,,204,58.0
+2026-03-19T09:26:11.677830+00:00,KI-Bot,PerplexityBot,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",n/a,http://typo3/leistungen/,,204,21.8
+2026-03-19T09:26:12.422052+00:00,Mensch,—,"Mozilla/5.0 (Macintosh; Intel Mac OS X 14_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",n/a,http://typo3/blog/,https://t.co/,204,71.8
+2026-03-19T09:26:13.285179+00:00,KI-Bot,MetaAI-Crawler,meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler),n/a,http://typo3/blog/artikel-1/,,204,24.0
+2026-03-19T09:26:14.176006+00:00,KI-Bot,MetaAI-Crawler,meta-externalagent/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler),n/a,http://typo3/blog/artikel-2/,,204,22.8
+2026-03-19T09:26:15.811681+00:00,KI-Bot,PerplexityBot,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot",n/a,http://typo3/produkte/,,204,28.6
+2026-03-19T09:26:16.751960+00:00,KI-Bot,CopilotScraping,Mozilla/5.0 AppleWebKit/537.36; compatible; CopilotScraping/1.0 (+https://aka.ms/CopilotScraping),n/a,http://typo3/blog/artikel-2/,,204,48.2
+2026-03-19T09:26:17.721335+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/blog/artikel-2/,https://www.google.de/,204,33.8
+2026-03-19T09:26:18.532980+00:00,Mensch,—,"Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.6261.90 Mobile Safari/537.3",n/a,http://typo3/blog/,,204,53.8
+2026-03-19T09:26:20.387675+00:00,Mensch,—,Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:123.0) Gecko/20100101 Firefox/123.0,n/a,http://typo3/blog/artikel-2/,,204,37.3
+2026-03-19T09:26:21.558440+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/,,204,42.5
+2026-03-19T09:26:22.460882+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",n/a,http://typo3/kontakt/,,204,40.5
+2026-03-19T09:26:23.851839+00:00,KI-Bot,ChatGPT-User,"Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot",n/a,http://typo3/blog/artikel-1/,,204,40.1
+2026-03-19T09:26:25.464438+00:00,Mensch,—,Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:123.0) Gecko/20100101 Firefox/123.0,n/a,http://typo3/blog/artikel-1/,https://www.google.com/,204,55.2
+2026-03-19T09:26:27.075268+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/leistungen/,https://www.linkedin.com/,204,35.8
+2026-03-19T09:26:27.925929+00:00,Klassischer Bot,YandexBot,Mozilla/5.0 (compatible; YandexBot/3.0; +http://yandex.com/bots),n/a,http://typo3/blog/,,204,30.5
+2026-03-19T09:26:28.768154+00:00,Mensch,—,"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",n/a,http://typo3/impressum/,https://www.linkedin.com/,204,40.0
+2026-03-19T09:26:29.482827+00:00,Klassischer Bot,DuckDuckBot,DuckDuckBot/1.0; (+http://duckduckgo.com/duckduckbot.html),n/a,http://typo3/datenschutz/,,204,36.9
+2026-03-19T09:26:30.246110+00:00,Klassischer Bot,AhrefsBot,Mozilla/5.0 (compatible; AhrefsBot/7.0; +http://ahrefs.com/robot/),n/a,http://typo3/blog/,,204,37.5
+2026-03-19T09:26:31.719506+00:00,Mensch,—,"Mozilla/5.0 (iPhone; CPU iPhone OS 17_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E1",n/a,http://typo3/blog/artikel-1/,,204,71.1

@@ -1,0 +1,4 @@
+echo data/ >> .gitignore
+echo *.zip >> .gitignore
+echo *.log >> .gitignore
+echo node_modules/ >> .gitignore

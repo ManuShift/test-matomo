@@ -1,0 +1,107 @@
+services:
+
+  # ──────────────────────────────────────────────────────
+  # MariaDB – gemeinsame Datenbank für TYPO3 + Matomo
+  # ──────────────────────────────────────────────────────
+  db:
+    image: mariadb:10.11
+    container_name: matomo_db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: typo3
+      MYSQL_USER: typo3
+      MYSQL_PASSWORD: typo3pass
+    volumes:
+      - ./data/mariadb:/var/lib/mysql
+      - ./mariadb/init:/docker-entrypoint-initdb.d:ro
+    ports:
+      - "3306:3306"
+    networks:
+      - backend
+
+  # ──────────────────────────────────────────────────────
+  # TYPO3 13 (aktuell stabile LTS)
+  # ──────────────────────────────────────────────────────
+  typo3:
+    image: martinhelmich/typo3:13
+    container_name: matomo_typo3
+    restart: unless-stopped
+    depends_on:
+      - db
+    environment:
+      TYPO3_DB_HOST: db
+      TYPO3_DB_NAME: typo3
+      TYPO3_DB_USER: typo3
+      TYPO3_DB_PASSWORD: typo3pass
+    volumes:
+      - ./data/typo3/fileadmin:/var/www/html/fileadmin
+      - ./data/typo3/uploads:/var/www/html/uploads
+      - ./data/typo3/typo3conf:/var/www/html/typo3conf
+    ports:
+      - "8080:80"
+    networks:
+      - backend
+      - frontend
+
+  # ──────────────────────────────────────────────────────
+  # Matomo 5
+  # ──────────────────────────────────────────────────────
+  matomo:
+    image: matomo:5
+    container_name: matomo_app
+    restart: unless-stopped
+    depends_on:
+      - db
+    environment:
+      MATOMO_DATABASE_HOST: db
+      MATOMO_DATABASE_DBNAME: matomo
+      MATOMO_DATABASE_USERNAME: matomo
+      MATOMO_DATABASE_PASSWORD: matomopass
+    volumes:
+      - ./data/matomo/config:/var/www/html/config
+    ports:
+      - "8081:80"
+    networks:
+      - backend
+      - frontend
+  # ──────────────────────────────────────────────────────
+  # Traffic-Generator (Python)
+  #
+  # Normaler Start:
+  #   docker compose run --rm traffic-generator
+  #
+  # Mit Parametern:
+  #   docker compose run --rm traffic-generator python generate_traffic.py \
+  #     --requests 500 --bot-ratio 0.5 --delay-min 0.1 --delay-max 1.0
+  #
+  # Nur simulieren (kein echter Request):
+  #   docker compose run --rm traffic-generator python generate_traffic.py --dry-run
+  # ──────────────────────────────────────────────────────
+  traffic-generator:
+    build:
+      context: ./traffic-generator
+      dockerfile: Dockerfile
+    container_name: matomo_traffic_gen
+    restart: "no"
+    depends_on:
+      - matomo
+      - typo3
+    environment:
+      MATOMO_URL: http://matomo/matomo.php
+      MATOMO_SITE_ID: "1"
+      MATOMO_TOKEN_AUTH: ""        # ← nach Matomo-Setup hier eintragen
+      TYPO3_URL: http://typo3
+      TOTAL_REQUESTS: "200"
+      BOT_RATIO: "0.4"             # 40 % Bot-Traffic, 60 % Menschen
+      DELAY_MIN: "0.3"
+      DELAY_MAX: "2.0"
+    volumes:
+      - ./traffic-generator:/app
+      - ./data/traffic-logs:/app/logs
+    networks:
+      - frontend
+
+networks:
+  frontend:
+  backend:
